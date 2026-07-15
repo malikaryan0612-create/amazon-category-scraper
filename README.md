@@ -1,6 +1,6 @@
 # Amazon Category Scraper
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-Stealth-orange?logo=playwright&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 
